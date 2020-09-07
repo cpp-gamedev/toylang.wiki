@@ -1,0 +1,1 @@
+This wiki page documents the syntax and specification of toylang.
