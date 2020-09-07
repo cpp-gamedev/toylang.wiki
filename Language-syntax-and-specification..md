@@ -6,7 +6,7 @@ This wiki page documents the syntax and specification of toylang.
 
 Variables are declared like so:
 
-```rs
+```js
 myVariable := 123; //declaration
 myVariable = "123"; // assignment
 ```
