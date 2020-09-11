@@ -74,10 +74,19 @@ greet := fn(name) {
 }
 ```
 
+Functions can also be used as keys to objects
+
+```lua
+Greeter := { 
+  greet(name) {
+   "Hello ! " + name;
+ }
+}
+```
 ### Interpolation
 Strings can be interpolated using `{}`
 
-```rs
+```js
 word := "interpolated" ;
 print "this is an {word} string"; //this is an interpolated string
 ```
